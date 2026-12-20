@@ -8,7 +8,7 @@ My work focuses on building practical applications, developing intelligent syste
 
 ## 🛠️ Technologies & Tools
 
-- **Programming:** Python
+- **Programming:** Python and C++
 - **AI & Machine Learning:** TensorFlow, Keras, Scikit-learn
 - **Data Processing:** Pandas, NumPy
 - **Data Formats:** JSON
