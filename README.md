@@ -1,124 +1,102 @@
-# Projects 
+---
+title: 🌊 Flood Forecasting Agent
+emoji: 🌦️
+colorFrom: blue
+colorTo: green
+sdk: streamlit
+sdk_version: "1.26.0"   # or your Streamlit version
+app_file: app.py
+pinned: false
+---
 
-> Professional and secured projects developed by **Sarwan Zada**
+# 🌊 Flood Forecasting Agent
+An AI-powered **Internet of Agents** solution for predicting flood risks and locating nearby safe places.
+
+## 🚀 Features
+- **Flood Risk Agent** → Predicts possible flooding in a given location using weather + geodata.
+- **Safety Agent** → Suggests nearby safe locations if the area is at risk.
+- **Streamlit UI** → Simple interface with tables, charts, and interactive maps.
+
+## 📂 Project Structure
+
+flood-forecasting-agent/
+├── app.py                # Main Streamlit app (UI + calls agents)
+├── agents.py             # Defines FloodRiskAgent & SafetyAgent wrappers
+├── flood_agent.py        # Flood risk prediction logic
+├── safety_agent.py       # Safe places logic
+├── data_fetcher.py       # Functions for coordinates, forecast, nearby locations
+├── risk_calculator.py    # Flood risk calculation rules
+├── visualization.py      # Functions to display table, charts, and map
+├── requirements.txt      # Dependencies for the project
+└── README.md             # Project documentation
+
+## ⚙️ Installation
+
+1. Clone this repository or download the code:  
+   ```bash
+   git clone https://github.com/yourusername/flood-forecasting-agent.git
+   cd flood-forecasting-agent```
+   
+2. Create a virtual environment (recommended):  
+   ```bash
+   python -m venv venv
+   source venv/bin/activate   # Mac/Linux
+   venv\Scripts\activate      # Windows```
+3. Install dependencies:  
+   ```bash
+   pip install -r requirements.txt```
+
 
 ---
 
-## 👨‍💻 Developer Introduction
+## 🚀 Usage
 
-Hello, I am **Sarwan Zada**, a BS Artificial Intelligence student at Ibadat International University, Islamabad, Pakistan.  
-I work in the fields of:
+Run the Streamlit app locally:  
+```bash
+streamlit run app.py```
 
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-- AI Applications & Automation
-
-I am passionate about building secure, scalable, and impactful technology solutions.
 
 ---
 
+## 🧩 Agents (Hackathon Requirement)
 
-# 🚀 Features
+- **FloodRiskAgent**:  
+  - Input: `place_name` (string)  
+  - Output: Flood forecast for the main location  
 
-- C++ Basic Terminal Projects
-- Python Advance Projects
-- Modern and scalable architecture
-- Secure implementation practices
-- Clean and maintainable codebase
-- User-friendly workflow
-- Fast and optimized performance
-- API/Data handling support
-- Cross-platform compatibility
+- **SafetyAgent**:  
+  - Input: `latitude`, `longitude`  
+  - Output: Safer nearby locations with lower flood risk  
 
----
-
-# 🛠️ Technologies Used
-
-- C++ 
-- Python
-- JavaScript / TypeScript
-- Node.js
-- React
-- FastAPI / Flask / Django
-- Machine Learning Libraries
-- SQL / NoSQL Databases
-
-(Modify according to your project)
+Together, these agents simulate collaboration in the **Internet of Agents** ecosystem.
 
 ---
 
-# 🔐 Security Notice
+## 🌟 Features
 
-Security and responsible usage are important parts of this project.
-
-This project includes:
-
-- Input validation mechanisms
-- Secure coding practices
-- Environment variable protection
-- Error handling and exception management
-- Dependency and package management awareness
-- Protection against unauthorized modifications
-- Controlled access principles
-
-Users are strongly advised to follow ethical and secure development practices while using this project.
+- Fetches real-time weather data via API  
+- Predicts flood risk based on temperature, humidity, condition, and wind speed  
+- Finds nearby safer locations automatically  
+- Displays results in **tables, charts, and interactive maps**  
 
 ---
 
-# ⚠️ Usage & Consent Policy
+## 🙌 Acknowledgements
 
-## Important Notice
-
-This project is the intellectual work of **Sarwan Zada**.
-
-### The following conditions apply:
-
-- This project must **not** be copied, modified, redistributed, or used commercially without explicit permission from the author.
-- Prior consent from **Sarwan Zada** is required before using this project in:
-  - Academic submissions
-  - Commercial products
-  - Public deployments
-  - Research publications
-  - Training or workshops
-
----
+- Built with [Streamlit](https://streamlit.io/)  
+- Weather data from [OpenWeather API](https://openweathermap.org/api)  
+- Developed for [lablab.ai Internet of Agents Hackathon](https://lablab.ai/event/internet-of-agents)
 
 
 
-# 📜 License & Permissions
+**1️⃣ Enter a place name**  
+![Enter Place](images/enter_place.png)
 
-This repository is protected under custom usage conditions.
+**2️⃣ Flood forecast table & charts**  
+![Forecast Table](images/forecast_table.png)  
+![Forecast Charts](images/forecast_chart1.png)
+![Forecast Charts](images/forecast_chart2.png)
 
-Unauthorized use, redistribution, or plagiarism of this project is prohibited.
+**3️⃣ Interactive map with nearby safe locations**  
+![Map View](images/map_view.png)
 
-For permissions, collaborations, or official usage requests, please contact the author.
-
----
-
-# 📧 Contact
-
-**Sarwan Zada**  
-ML Engineer
-
-- GitHub: https://github.com/sarwanzada
-- LinkedIn: http://www.linkedin.com/in/sarwan-zada
-
----
-
-# ⭐ Support
-
-If you appreciate this project:
-
-- Star the repository ⭐
-- Follow the developer
-- Provide proper attribution
-- Respect the usage policy
-
----
-
-# 🤝 Ethical Usage
-
-This project is intended for educational, research, and professional learning purposes only.
-
-Users are expected to use this project responsibly and ethically.
