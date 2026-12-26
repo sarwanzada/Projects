@@ -1,0 +1,13 @@
+tag	band	variants	lead_abs_z	n_sets	sets_by_lambda	set_sizes	stability	slots_exhausted	converged	seconds
+rs55987642_chr11_67200812	weak	2565	7.9	2	2/2/2/2	2,4	1.0	False	True	22.1
+rs56118251_chr3_171534525	weak	2881	7.2	1	1/1/1/1	4	1.0	False	True	7.7
+rs7908745_chr10_45953767	weak	2282	6.0	1	1/1/1/1	43	1.0	False	True	60.4
+rs6482072_chr10_20250530	weak	3939	5.7	1	1/1/1/1	10	1.0	False	True	31.8
+rs6869845_chr5_122833703	moderate	3021	12.0	1	2/1/1/1	7	0.5	False	True	30.2
+rs17476364_chr10_71094504	moderate	3725	11.5	1	1/1/1/1	1	1.0	False	True	40.3
+rs1689801_chr1_182165484	moderate	2913	9.8	1	1/1/1/1	16	1.0	False	True	22.4
+rs11846704_chr14_35186694	moderate	3665	8.8	1	1/1/1/1	3	1.0	False	True	41.8
+rs28601761_chr8_126500031	strong	2644	46.0	9	10/9/10/9	1,3,1,10,5,1,3,1,14	0.27	True	True	34.9
+rs9987289_chr8_9183358	strong	4416	25.0	6	6/6/9/7	2,2,1,2,1,1	0.44	False	True	60.4
+rs17725246_chr7_44581986	strong	2521	24.2	10	10/10/9/9	1,2,2,1,3,2,26,8,11,1	0.73	True	True	33.0
+rs2235215_chr6_16131156	strong	3173	21.4	6	6/6/6/6	2,6,12,8,1,1	0.33	False	True	55.2
